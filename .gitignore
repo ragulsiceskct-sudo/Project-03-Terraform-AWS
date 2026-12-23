@@ -1,0 +1,19 @@
+# Terraform working directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform plan files
+*.tfplan
+crash.log
+crash.*.log
+
+# Local variable values
+terraform.tfvars
+*.auto.tfvars
+
+# Keep the provider lock file
+!.terraform.lock.hcl
+tfplan
