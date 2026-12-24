@@ -15,6 +15,7 @@ env:
   AWS_REGION: ap-south-1
   TF_IN_AUTOMATION: true
   TF_VAR_admin_cidr: ${{ secrets.ADMIN_CIDR }}
+  TF_VAR_instance_type: t3.micro
 
 jobs:
   terraform-plan:
