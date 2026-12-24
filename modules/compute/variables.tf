@@ -29,3 +29,7 @@ variable "admin_cidr" {
     error_message = "admin_cidr must be a valid CIDR block, such as 203.0.113.10/32."
   }
 }
+variable "ami_id" {
+  description = "Amazon Machine Image ID for the EC2 instance"
+  type        = string
+}

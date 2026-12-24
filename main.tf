@@ -22,6 +22,7 @@ module "compute" {
   subnet_id     = module.networking.public_subnet_ids[0]
   instance_type = var.instance_type
   admin_cidr    = var.admin_cidr
+  ami_id        = var.ami_id
 }
 
 resource "aws_s3_bucket" "application" {

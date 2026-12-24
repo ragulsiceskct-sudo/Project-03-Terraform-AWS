@@ -39,3 +39,8 @@ variable "admin_cidr" {
   description = "Public IP CIDR allowed for SSH"
   type        = string
 }
+variable "ami_id" {
+  description = "Amazon Machine Image ID for the EC2 instance"
+  type        = string
+  default     = "ami-095ce49368f12e811"
+}
